@@ -196,7 +196,7 @@ namespace Schatjagers
             AuthHelper.loggedinusername = username;
 
             Hide();
-            var main = new Form1();
+            var main = new frmMain();
             main.FormClosed += (_, _) => Close();
             main.Show();
         }
