@@ -5,6 +5,7 @@ namespace Schatjagers
         public Form1()
         {
             InitializeComponent();
+            Text = "Schatjagers - welkom, " + AuthHelper.loggedinusername;
         }
     }
 }
